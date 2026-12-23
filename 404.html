@@ -1,14 +1,30 @@
----
-layout: default
-permalink: /404.html 
----
-
-<section class="lost-container">
-  <h1>Uh oh!</h1>
-  <div class="link">
-    <img class="selfie" alt="{{ site.title }}" src="{{ site.url }}/assets/images/error.gif" />
-  </div>
-  <br />
-  <br />
-  <a href="/">Take me home!</a>
-</section>
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayfa bulunamadı | Güldeniz Bektaş</title>
+<meta name="description" content="Aradığın sayfa bulunamadı. Güldeniz Bektaş'ın yapay zeka hakkındaki yazılarına, videolarına ve projelerine ana sayfadan kolayca ulaşabilir, devam edebilirsin.">
+<meta name="robots" content="noindex">
+<!-- Bu sayfa her adres derinliğinde açılabildiği için stil ve simge sayfanın içinde duruyor -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B5D3B'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%23FFBBD8' stroke-width='8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Unbounded:wght@500;600&display=swap">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-content: center; justify-items: center; text-align: center; padding: 24px; background: #0A2A1D; color: #FFE1ED; font: 400 18px/1.6 Manrope, system-ui, sans-serif; }
+  .no { font: 600 min(34vw, 340px)/1.1 Unbounded, "Arial Black", sans-serif; letter-spacing: -.05em; color: #FFBBD8; margin: 0; }
+  h1 { font: 600 clamp(22px, 3.4vw, 42px)/1.2 Unbounded, "Arial Black", sans-serif; letter-spacing: -.03em; margin: 8px 0 12px; }
+  p { margin: 0; }
+  a { display: inline-flex; align-items: center; min-height: 64px; padding: 0 34px; margin-top: 34px; border-radius: 99px; background: #FFBBD8; color: #0A2A1D; font-weight: 600; text-decoration: none; }
+  a:hover { background: #FFE1ED; }
+  a:focus-visible { outline: 3px solid #FFE1ED; outline-offset: 4px; }
+</style>
+</head>
+<body>
+<p class="no" aria-hidden="true">404</p>
+<h1>Bu istasyon yok</h1>
+<p>Aradığın sayfa taşınmış ya da hiç açılmamış olabilir.</p>
+<a id="ana" href="/">Ana sayfaya dön</a>
+<script>if (location.protocol === 'file:') document.getElementById('ana').href = 'index.html';</script>
+</body>
+</html>
